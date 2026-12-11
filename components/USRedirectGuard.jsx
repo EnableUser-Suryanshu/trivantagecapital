@@ -15,14 +15,22 @@ export default function USRedirectGuard({ children }) {
   const { isUS, isLoaded } = useResidency();
   const pathname = usePathname();
   const router = useRouter();
+  const allowed = isAllowedForUS(pathname);
 
   useEffect(() => {
-    if (isLoaded && isUS && !isAllowedForUS(pathname)) {
+    if (isLoaded && isUS && !allowed) {
       router.replace("/");
     }
-  }, [isUS, isLoaded, pathname]);
+  }, [isUS, isLoaded, allowed]);
 
-  if (!isLoaded) return null;
-  if (isUS && !isAllowedForUS(pathname)) return null;
-  return children;
+  if (allowed) return children;
+  if (isLoaded && isUS) return null;
+
+  // Rendered on the server so crawlers get the full page. US visitors are
+  // hidden from it before paint by the data-us-hidden rule in globals.css.
+  return (
+    <div data-us-hidden="" className="contents">
+      {children}
+    </div>
+  );
 }

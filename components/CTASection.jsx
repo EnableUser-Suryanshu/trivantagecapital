@@ -5,10 +5,10 @@ import { useResidency } from "@/hooks/useResidency";
 const CTASection = () => {
   const { isUS, isLoaded } = useResidency();
 
-  if (!isLoaded || isUS) return null;
+  if (isLoaded && isUS) return null;
 
   return (
-    <section className="bg-primary/5 py-16 sm:py-20 md:py-32 border-t border-primary/5">
+    <section data-us-hidden="" className="bg-primary/5 py-16 sm:py-20 md:py-32 border-t border-primary/5">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 flex flex-col items-center text-center">
 
         <h3 className="serif-heading text-2xl sm:text-3xl md:text-5xl text-primary mb-6 sm:mb-8 !font-serif">

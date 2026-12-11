@@ -5,6 +5,7 @@ export const metadata = {
     title: "Investor Grievance | Trivantage Capital",
     description:
         "Register an investor complaint, view our grievance redressal mechanism, and access SCORES & ODR portals.",
+  alternates: { canonical: "/grievance" },
 };
 
 const SIDEBAR_LINKS = [

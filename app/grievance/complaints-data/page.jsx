@@ -6,6 +6,7 @@ import TrendYearlyTable from "@/components/TrendYearlyTable";
 export const metadata = {
   title: "Complaint Data | Trivantage Capital",
   description: "Monthly complaint data of Portfolio Manager as per SEBI regulations.",
+  alternates: { canonical: "/grievance/complaints-data" },
 };
 
 const Page = () => {

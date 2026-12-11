@@ -5,6 +5,7 @@ export const metadata = {
   title: "Contact Us | Trivantage Capital",
   description:
     "Get in touch with Trivantage Capital. Reach out to invest, partner, or for client servicing queries.",
+  alternates: { canonical: "/contact" },
 };
 
 const Page = () => {

@@ -4,6 +4,7 @@ export const metadata = {
   title: "Our Offering | Trivantage Capital",
   description:
     "Curated portfolios and disciplined execution — explore Trivantage Capital's investment offerings.",
+  alternates: { canonical: "/our-offering" },
 };
 
 const Page = () => {
@@ -85,48 +86,49 @@ const Page = () => {
         </section>
 
         {/* Emerging Leaders Portfolio */}
-        {/* <section id="emerging-leaders">
+        <section id="emerging-leaders">
           <div className="group flex flex-col md:flex-row-reverse gap-6 sm:gap-8 lg:gap-16 items-start">
-            
+
             <div className="w-full md:w-1/2 aspect-[4/3] rounded overflow-hidden bg-background-light relative">
               <div
                 className="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
                 style={{
-                  backgroundImage:
-                    "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBB5jLObQATwX75ko7nV7epkkXPvDqX1GdKbaLWQZUtvtl7UyNGOGsPpQJPxAdH0qMxND9oyv_jtMjUfIQqDOBcuCmHHloDPM9PaEJaEBu2maOyVu9F9FKaMc55eAzrp0XFgAruWXZadeT89PpP0ML8Z6ai5PHBuTgZ4DxHadC1wspjemU4E7rycB7TZkDIJT-_pjZ7HewS14kZzKK69ZCFvwU1O15akXbRY63ACKlo8HRdxLEXH-hijTEQb-qxhlDpICH-_pwqPYE')",
+                  backgroundImage: "url('/offerings/emerging-leaders.png')",
                 }}
               ></div>
             </div>
 
-            <div className="w-full md:w-1/2 pt-4">
-              <h2 className="serif-heading text-3xl font-bold text-primary mb-6 !font-serif">
+            <div className="w-full md:w-1/2">
+              <h2 className="serif-heading text-3xl font-bold text-primary mb-2 !font-serif">
                 Trivantage Capital Emerging Leaders Portfolio
               </h2>
 
+              <p className="serif-heading text-xl font-bold mb-6 !font-serif" style={{ color: '#a17a2e' }}>
+                Investing Ahead of the Leadership Curve
+              </p>
+
               <div className="text-primary leading-relaxed font-light space-y-4">
                 <p>
-                  Crafted to spot companies at an inflection point—businesses
-                  transitioning from promising challengers into future industry
-                  leaders.
+                  We look for promising small and mid-sized businesses at an
+                  inflection point, where they are ready to take the next step
+                  towards industry leadership.
                 </p>
 
                 <p>
-                  The portfolio emphasizes agility, innovation, and early-stage
-                  scalability, investing in firms that benefit from structural
-                  tailwinds and strong execution capabilities.
-                </p>
-
-                <p>
-                  By capturing opportunities ahead of the curve, the strategy is
-                  designed to generate outsized growth while maintaining a
-                  disciplined approach to risk.
+                  The portfolio backs companies that benefit from long-term
+                  industry shifts, bring fresh ideas to their markets, and have
+                  room to scale, supported by strong execution and sound
+                  governance. Through fundamental research and disciplined risk
+                  management, we seek to understand what sets these businesses
+                  apart before their potential is widely recognised. By investing
+                  early, while remaining mindful of valuations and business risks,
+                  we aim to capture their long-term growth.
                 </p>
               </div>
             </div>
 
-
           </div>
-        </section> */}
+        </section>
 
          <a
               href="/invest"

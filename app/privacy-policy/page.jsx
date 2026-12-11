@@ -4,6 +4,7 @@ export const metadata = {
   title: "Privacy Statement | Trivantage Capital",
   description:
     "Privacy Statement of Trivantage Capital Management India Private Limited — how we collect, use, store, share and protect personal data.",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 const sections = [

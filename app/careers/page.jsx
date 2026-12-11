@@ -6,6 +6,7 @@ export const metadata = {
   title: "Careers | Trivantage Capital",
   description:
     "Open roles at Trivantage Capital. Apply to join our research and investment team.",
+  alternates: { canonical: "/careers" },
 };
 
 async function getCareersJobs() {
