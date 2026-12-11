@@ -5,10 +5,10 @@ import { useResidency } from "@/hooks/useResidency";
 const StrategicOfferings = () => {
   const { isUS, isLoaded } = useResidency();
 
-  if (!isLoaded || isUS) return null;
+  if (isLoaded && isUS) return null;
 
   return (
-    <section className="bg-primary/5 py-16 sm:py-20 md:py-23">
+    <section data-us-hidden="" className="bg-primary/5 py-16 sm:py-20 md:py-23">
       <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
 
         <div className="border-b border-primary/10 pb-4 mb-10 sm:mb-12 md:mb-16">

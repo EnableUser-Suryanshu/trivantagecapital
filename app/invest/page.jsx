@@ -6,6 +6,7 @@ export const metadata = {
   title: "Invest With Us | Trivantage Capital",
   description:
     "Begin a bespoke investment journey with Trivantage Capital — onboarding, key documents, and a callback request form.",
+  alternates: { canonical: "/invest" },
 };
 
 const Page = () => {

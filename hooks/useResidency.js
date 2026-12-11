@@ -8,7 +8,10 @@ export function useResidency() {
     const read = () => {
       const accepted = sessionStorage.getItem("disclaimerAccepted") === "true";
       const residency = sessionStorage.getItem("disclaimerResidency");
-      setState({ isUS: accepted && residency === "us", isLoaded: true });
+      const isUS = accepted && residency === "us";
+      if (isUS) document.documentElement.setAttribute("data-residency", "us");
+      else document.documentElement.removeAttribute("data-residency");
+      setState({ isUS, isLoaded: true });
     };
     read();
     window.addEventListener("storage", read);

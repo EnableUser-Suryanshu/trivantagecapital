@@ -71,6 +71,12 @@ body {
   overflow-x: hidden;
 }
 
+/* Content not available to US residents. data-residency is set on <html>
+   by an inline script in the root layout, before the page paints. */
+html[data-residency="us"] [data-us-hidden] {
+  display: none !important;
+}
+
 h1,
 h2,
 h4 {

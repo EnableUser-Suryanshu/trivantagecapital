@@ -18,6 +18,7 @@ export async function generateMetadata({ params }) {
   return {
     title: `${person.name} - ${person.designation} | Trivantage Capital`,
     description: person.bio[0].replace(/<[^>]+>/g, ""),
+    alternates: { canonical: `/about/${person.slug}` },
   };
 }
 

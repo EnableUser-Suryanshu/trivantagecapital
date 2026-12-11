@@ -6,6 +6,7 @@ export const metadata = {
   title: "Make a Payment | Trivantage Capital",
   description:
     "Scan the UPI QR codes for Kotak Mahindra Bank or IndusInd Bank to pay Trivantage Capital directly.",
+  alternates: { canonical: "/invest/payment" },
 };
 
 const Page = () => {

@@ -4,6 +4,7 @@ export const metadata = {
   title: "Website Disclaimer | Trivantage Capital",
   description:
     "Website Disclaimer for Trivantage Capital — important information about general use, no solicitation, performance disclaimers and regulatory matters.",
+  alternates: { canonical: "/regulatory" },
 };
 
 const sections = [

@@ -4,6 +4,7 @@ export const metadata = {
   title: "List of Empanelled Distributors | Trivantage Capital",
   description:
     "List of distributors empanelled with Trivantage Capital, along with their APRN, address, contact details and date of empanelment.",
+  alternates: { canonical: "/invest/empanelled-distributors" },
 };
 
 const DISTRIBUTORS = [

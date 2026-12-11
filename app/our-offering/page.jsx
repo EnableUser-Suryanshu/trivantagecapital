@@ -4,6 +4,7 @@ export const metadata = {
   title: "Our Offering | Trivantage Capital",
   description:
     "Curated portfolios and disciplined execution — explore Trivantage Capital's investment offerings.",
+  alternates: { canonical: "/our-offering" },
 };
 
 const Page = () => {

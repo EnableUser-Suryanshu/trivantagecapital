@@ -4,6 +4,7 @@ export const metadata = {
   title: "Terms and Conditions | Trivantage Capital",
   description:
     "Terms and Conditions of Use for the Trivantage Capital Management India Private Limited website.",
+  alternates: { canonical: "/terms-of-service" },
 };
 
 const sections = [

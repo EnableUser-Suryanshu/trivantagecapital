@@ -8,6 +8,7 @@ export const metadata = {
   title: "Our Team | Trivantage Capital",
   description:
     "Meet the leadership and research team behind Trivantage Capital.",
+  alternates: { canonical: "/about/our-team" },
 };
 
 const founder = teamMembers[0];

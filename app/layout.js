@@ -1,6 +1,7 @@
 import Script from "next/script";
 import { Geist, Geist_Mono, Manrope, Playfair_Display, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
+import { SITE_URL, HOME_DESCRIPTION } from "@/lib/site";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import DisclaimerModal from "../components/DisclaimerModal";
@@ -19,15 +20,23 @@ const libre_baskerville = Libre_Baskerville({
 });
 
 export const metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Trivantage Capital",
-  description: "Trivantage Capital is a leading investment firm dedicated to providing innovative financial solutions and exceptional service to our clients. With a focus on delivering superior returns and managing risk, we offer a range of investment products and services tailored to meet the unique needs of our clients. Our team of experienced professionals is committed to helping our clients achieve their financial goals through strategic investment management and personalized advice.",
+  description: HOME_DESCRIPTION,
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
 
       <head>
+        {/* Runs before first paint so content restricted for US residents
+            (data-us-hidden) is never shown to them. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try { if (sessionStorage.getItem("disclaimerAccepted") === "true" && sessionStorage.getItem("disclaimerResidency") === "us") document.documentElement.setAttribute("data-residency", "us"); } catch (e) {}`,
+          }}
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
           rel="stylesheet"
