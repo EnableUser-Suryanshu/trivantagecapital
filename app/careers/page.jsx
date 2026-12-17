@@ -1,13 +1,14 @@
 import React from "react";
 import JobAccordion from "@/components/JobAccordion";
 import CareersForm from "@/components/CareersForm";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Careers | Trivantage Capital",
   description:
     "Open roles at Trivantage Capital. Apply to join our research and investment team.",
-  alternates: { canonical: "/careers" },
-};
+  path: "/careers",
+});
 
 async function getCareersJobs() {
   try {

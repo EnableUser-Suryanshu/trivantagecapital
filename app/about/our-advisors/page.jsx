@@ -2,13 +2,14 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { advisors } from "@/lib/advisorConfig";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Our Advisors | Trivantage Capital",
   description:
     "Trivantage Capital's advisors — independent voices guiding our investment philosophy.",
-  alternates: { canonical: "/about/our-advisors" },
-};
+  path: "/about/our-advisors",
+});
 
 const Page = () => {
   return (

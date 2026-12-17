@@ -1,13 +1,14 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Make a Payment | Trivantage Capital",
   description:
     "Scan the UPI QR codes for Kotak Mahindra Bank or IndusInd Bank to pay Trivantage Capital directly.",
-  alternates: { canonical: "/invest/payment" },
-};
+  path: "/invest/payment",
+});
 
 const Page = () => {
   return (

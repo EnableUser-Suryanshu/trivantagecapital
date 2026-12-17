@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { teamMembers, getTeamMember } from "@/lib/teamConfig";
 import { advisors, getAdvisor } from "@/lib/advisorConfig";
 import TeamMembersGrid from "@/components/TeamMembersGrid";
+import { pageMetadata } from "@/lib/site";
 
 const allPeople = [...teamMembers, ...advisors];
 
@@ -15,11 +16,11 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const person = allPeople.find((p) => p.slug === slug);
   if (!person) return { title: "Not Found" };
-  return {
+  return pageMetadata({
     title: `${person.name} - ${person.designation} | Trivantage Capital`,
     description: person.bio[0].replace(/<[^>]+>/g, ""),
-    alternates: { canonical: `/about/${person.slug}` },
-  };
+    path: `/about/${person.slug}`,
+  });
 }
 
 export default async function PersonPage({ params }) {

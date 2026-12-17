@@ -1,11 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "List of Empanelled Distributors | Trivantage Capital",
   description:
     "List of distributors empanelled with Trivantage Capital, along with their APRN, address, contact details and date of empanelment.",
-  alternates: { canonical: "/invest/empanelled-distributors" },
-};
+  path: "/invest/empanelled-distributors",
+});
 
 const DISTRIBUTORS = [
   {

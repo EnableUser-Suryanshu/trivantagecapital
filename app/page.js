@@ -6,19 +6,13 @@ import StrategicOfferings from '../components/StrategicOfferings'
 import BlogsSection from '../components/BlogsSection'
 import YouTubeSection from '../components/YouTubeSection'
 import ComplaintDataPopup from '../components/ComplaintDataPopup'
-import { HOME_DESCRIPTION } from '@/lib/site'
+import { HOME_DESCRIPTION, pageMetadata } from '@/lib/site'
 
-export const metadata = {
+export const metadata = pageMetadata({
+  title: 'Trivantage Capital',
   description: HOME_DESCRIPTION,
-  alternates: { canonical: '/' },
-  openGraph: {
-    title: 'Trivantage Capital',
-    description: HOME_DESCRIPTION,
-    url: '/',
-    siteName: 'Trivantage Capital',
-    type: 'website',
-  },
-}
+  path: '/',
+})
 
 const page = () => {
   return (

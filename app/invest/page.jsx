@@ -1,13 +1,14 @@
 import React from "react";
 import InvestCallbackForm from "../../components/InvestCallbackForm";
 import ExternalLink from "../../components/ExternalLink";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Invest With Us | Trivantage Capital",
   description:
     "Begin a bespoke investment journey with Trivantage Capital — onboarding, key documents, and a callback request form.",
-  alternates: { canonical: "/invest" },
-};
+  path: "/invest",
+});
 
 const Page = () => {
   return (

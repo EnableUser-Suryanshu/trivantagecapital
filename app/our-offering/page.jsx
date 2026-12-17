@@ -1,11 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Our Offering | Trivantage Capital",
   description:
     "Curated portfolios and disciplined execution — explore Trivantage Capital's investment offerings.",
-  alternates: { canonical: "/our-offering" },
-};
+  path: "/our-offering",
+});
 
 const Page = () => {
   return (
@@ -42,7 +43,7 @@ const Page = () => {
                 className="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
                 style={{
                   backgroundImage:
-                    "url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrp5105VKpD3fY8oS6ZMr3VDILMxiFzcmBHJgWv5TWRUs_2USgnOOPoqQT3LalOD56Ryu7MgG0cO2eRUlWVe0_Rmk9f9y_453YLPPO75RtuYPnpD80LPPVsHIM_ebCXYmIV_wBFpnZygUzDzgvq1BWBoJr4hT0CTppxWaziAUj-YipTwa_3wcC2j39urWSYyjBeWFqMHHqSAzU5fpOyAHd0G_uqjbMWPr6sNzSg2BNPV5N2Ouq_xax_8ZSOWyQr2VlTIqS-BtGm3U')",
+                    "url('/offerings/edge.png')",
                 }}
               ></div>
             </div>

@@ -1,11 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Privacy Statement | Trivantage Capital",
   description:
     "Privacy Statement of Trivantage Capital Management India Private Limited — how we collect, use, store, share and protect personal data.",
-  alternates: { canonical: "/privacy-policy" },
-};
+  path: "/privacy-policy",
+});
 
 const sections = [
   {

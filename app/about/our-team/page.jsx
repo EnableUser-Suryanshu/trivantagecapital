@@ -3,13 +3,14 @@ import Image from "next/image";
 
 import { teamMembers } from "@/lib/teamConfig";
 import TeamMembersGrid from "@/components/TeamMembersGrid";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Our Team | Trivantage Capital",
   description:
     "Meet the leadership and research team behind Trivantage Capital.",
-  alternates: { canonical: "/about/our-team" },
-};
+  path: "/about/our-team",
+});
 
 const founder = teamMembers[0];
 

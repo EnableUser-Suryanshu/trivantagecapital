@@ -1,12 +1,13 @@
 import React from 'react';
 import ComplaintForm from '@/components/ComplaintForm';
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
-    title: "Investor Grievance | Trivantage Capital",
-    description:
-        "Register an investor complaint, view our grievance redressal mechanism, and access SCORES & ODR portals.",
-  alternates: { canonical: "/grievance" },
-};
+export const metadata = pageMetadata({
+  title: "Investor Grievance | Trivantage Capital",
+  description:
+    "Register an investor complaint, view our grievance redressal mechanism, and access SCORES & ODR portals.",
+  path: "/grievance",
+});
 
 const SIDEBAR_LINKS = [
     { label: "Grievance Redressal Policy", href: "/complaints/Trivantage Capital - Grievance Redressal Mechanism.pdf", external: true, note: "PDF, 48 KB, opens in new tab" },
