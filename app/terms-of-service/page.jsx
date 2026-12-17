@@ -1,11 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Terms and Conditions | Trivantage Capital",
   description:
     "Terms and Conditions of Use for the Trivantage Capital Management India Private Limited website.",
-  alternates: { canonical: "/terms-of-service" },
-};
+  path: "/terms-of-service",
+});
 
 const sections = [
   {

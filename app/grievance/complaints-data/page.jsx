@@ -2,12 +2,14 @@ import React from "react";
 import ComplaintDataTable from "@/components/ComplaintDataTable";
 import TrendMonthlyTable from "@/components/TrendMonthlyTable";
 import TrendYearlyTable from "@/components/TrendYearlyTable";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Complaint Data | Trivantage Capital",
-  description: "Monthly complaint data of Portfolio Manager as per SEBI regulations.",
-  alternates: { canonical: "/grievance/complaints-data" },
-};
+  description:
+    "Monthly complaint data of Portfolio Manager as per SEBI regulations.",
+  path: "/grievance/complaints-data",
+});
 
 const Page = () => {
   return (

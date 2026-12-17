@@ -1,11 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Website Disclaimer | Trivantage Capital",
   description:
     "Website Disclaimer for Trivantage Capital — important information about general use, no solicitation, performance disclaimers and regulatory matters.",
-  alternates: { canonical: "/regulatory" },
-};
+  path: "/regulatory",
+});
 
 const sections = [
   {

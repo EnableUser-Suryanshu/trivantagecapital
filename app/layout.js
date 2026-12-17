@@ -1,7 +1,7 @@
 import Script from "next/script";
 import { Geist, Geist_Mono, Manrope, Playfair_Display, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
-import { SITE_URL, HOME_DESCRIPTION } from "@/lib/site";
+import { SITE_URL, HOME_DESCRIPTION, GOOGLE_SITE_VERIFICATION } from "@/lib/site";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import DisclaimerModal from "../components/DisclaimerModal";
@@ -23,6 +23,9 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Trivantage Capital",
   description: HOME_DESCRIPTION,
+  ...(GOOGLE_SITE_VERIFICATION && {
+    verification: { google: GOOGLE_SITE_VERIFICATION },
+  }),
 };
 
 export default function RootLayout({ children }) {
